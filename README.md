@@ -1,0 +1,2 @@
+# MergeSortMajor
+Merge Sort
